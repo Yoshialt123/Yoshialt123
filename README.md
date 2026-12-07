@@ -1,85 +1,106 @@
+
+<div align="center">
+
 # 👋 Hey, I'm Yoshi!
 
-### Developer • Cybersecurity Enthusiast • Builder of Things
+### Developer | Cybersecurity Enthusiast | Builder of Things
 
-> From experimenting with Termux as a kid to building web applications and exploring cybersecurity. Still learning, still breaking things, still figuring it out.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=550&lines=Building+things+and+breaking+things.;Learning+cybersecurity.;From+Termux+experiments+to+real+projects." />
 
-I'm an aspiring **IT professional** interested in software development, cybersecurity, system administration, and building things that solve actual problems.
+[![GitHub](https://img.shields.io/badge/GitHub-Yoshialt123-181717?style=for-the-badge&logo=github)](https://github.com/Yoshialt123)
+[![Profile Views](https://komarev.com/ghpvc/?username=Yoshialt123&style=for-the-badge&color=blue)](https://github.com/Yoshialt123)
 
-I enjoy experimenting with technologies, troubleshooting systems, learning how things work under the hood, and turning random ideas into working projects.
-
-- 🔭 Currently working on personal development projects and exploring cybersecurity.
-- 🌱 Learning more about Linux, networking, programming, and penetration testing.
-- 💻 Interested in web development, IoT, and system-level technologies.
-- 🛠️ I enjoy learning by building, breaking, debugging, and rebuilding.
-- 🎯 Goal: Become a skilled cybersecurity professional.
+</div>
 
 ---
 
-## 🧰 Technologies & Tools
+## `$ whoami`
 
-**Languages & Development**
+From experimenting with Termux as a kid to building web applications and exploring cybersecurity.
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,python,c,bash](https://skillicons.dev/icons?i=html,css,js,python,c,bash)" />
-\</p>
+I'm an aspiring IT professional interested in software development, cybersecurity, Linux, networking, and system administration.
 
-**Tools & Platforms**
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=linux,ubuntu,git,github,vscode,raspberrypi,supabase](https://skillicons.dev/icons?i=linux,ubuntu,git,github,vscode,raspberrypi,supabase)" /> \</p>
-
-*These are technologies I've explored or worked with, not a claim of equal proficiency in every one.*
+- 🔭 Building personal projects and experimenting with technology.
+- 🌱 Learning cybersecurity, networking, Linux, and programming.
+- 💻 Interested in web development, IoT, and penetration testing.
+- 🛠️ I learn by building, breaking, debugging, and rebuilding.
+- 🎯 Long-term goal: Become a cybersecurity professional.
 
 ---
 
-## 📊 GitHub Statistics
+## 🧰 Tech Stack
 
-\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Yoshialt123&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Yoshialt123\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />   \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Yoshialt123&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=Yoshialt123\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" /> \</p>
+<div align="center">
 
-\<p align="center">   \<img width="70%" src="[https://streak-stats.demolab.com?user=Yoshialt123&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Yoshialt123\&theme=tokyonight\&hide_border=true)" /> \</p>
+### Languages
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python,c,bash&theme=dark" />
+
+### Tools & Technologies
+
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,git,github,vscode,raspberrypi,supabase&theme=dark" />
+
+</div>
 
 ---
 
-## 🚀 Featured Work
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Yoshialt123&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yoshialt123&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Yoshialt123&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
 
 ### 🌸 Cherisg — A Little Garden
 
-A personal web experience built with a focus on thoughtful design, interactive elements, and a little bit of creativity.
+A personalized interactive web experience built with creativity and thoughtful design.
 
-- Custom frontend experience
-- Interactive notes and daily messages
-- Supabase-powered content
-- Responsive design
+- Interactive sticky notes and daily messages.
+- Supabase integration.
+- Custom frontend and animations.
+- Responsive interface.
 
 ### 🌍 Smart Earthquake Detection System
 
-An IoT-based project exploring real-time earthquake detection using Raspberry Pi and motion sensors.
+An IoT-based earthquake detection project using Raspberry Pi and motion sensors.
 
-- Raspberry Pi integration
-- MPU6050 accelerometer and gyroscope
-- SW-420 vibration sensor
-- Python-based sensor processing
-- Buzzer alert system
-
-*More projects and experiments coming soon.*
+- Raspberry Pi 4 Model B.
+- MPU6050 accelerometer and gyroscope.
+- SW-420 vibration sensor.
+- Python sensor processing.
+- Automated buzzer alerts.
 
 ---
 
-## 📈 Contribution Activity
+## 📈 Contribution Graph
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Yoshialt123&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Yoshialt123\&theme=tokyo-night\&hide_border=true)" width="100%" />
-\</p>
+<div align="center">
 
----
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Yoshialt123&theme=tokyo-night&hide_border=true" />
 
-## 📫 Find Me Around the Internet
-
-- 💻 GitHub: [@Yoshialt123](https://github.com/Yoshialt123)
-- 📂 Repositories: [Explore my projects](https://github.com/Yoshialt123?tab=repositories)
+</div>
 
 ---
 
-\<p align="center">   \<i>"The best way to learn is to build something, break it, understand why it broke, and build it better."\</i> \</p>
+## 🌐 Connect
 
-\<p align="center">   Thanks for visiting my little corner of GitHub! ♡ \</p>
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Yoshialt123)
+
+**Thanks for visiting my corner of GitHub!**
+
+*"Build it. Break it. Understand it. Make it better."*
+
+</div>
