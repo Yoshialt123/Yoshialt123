@@ -3,7 +3,7 @@
 
 # 👋 Hey, I'm Yoshi!
 
-### Developer | Cybersecurity Enthusiast | Builder of Things
+### Developer • Cybersecurity Enthusiast • Builder of Things • Architect of my own destruction
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=550&lines=Building+things+and+breaking+things.;Learning+cybersecurity.;From+Termux+experiments+to+real+projects." />
 
@@ -32,7 +32,7 @@ I'm an aspiring IT professional interested in software development, cybersecurit
 
 <div align="center">
 
-### Languages
+### Languages & Development
 
 <img src="https://skillicons.dev/icons?i=html,css,js,python,c,bash&theme=dark" />
 
@@ -48,13 +48,9 @@ I'm an aspiring IT professional interested in software development, cybersecurit
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Yoshialt123&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+<img width="49%" src="https://ghstats.dev/api/card?username=Yoshialt123&theme=tokyonight" alt="Yoshi's GitHub Statistics" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yoshialt123&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Yoshialt123&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://streak-stats.demolab.com?user=Yoshialt123&theme=tokyonight&hide_border=true" alt="Yoshi's GitHub Streak" />
 
 </div>
 
@@ -62,45 +58,71 @@ I'm an aspiring IT professional interested in software development, cybersecurit
 
 ## 🚀 Featured Projects
 
-### 🌸 Cherisg — A Little Garden
+<div align="center">
 
-A personalized interactive web experience built with creativity and thoughtful design.
+### 🌸 cherishh
 
-- Interactive sticky notes and daily messages.
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-cherishh-ff8fc7?style=for-the-badge&logo=github)](https://github.com/Yoshialt123/cherishh)
+
+</div>
+
+A personalized interactive web experience built with creativity, thoughtful design, and custom features.
+
+- Interactive notes and daily messages.
+- Custom frontend experience.
 - Supabase integration.
-- Custom frontend and animations.
-- Responsive interface.
+- Responsive design and animations.
 
-### 🌍 Smart Earthquake Detection System
+<div align="center">
 
-An IoT-based earthquake detection project using Raspberry Pi and motion sensors.
+### 🌍 fbquake — Smart Earthquake Detection System
+
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-fbquake-70a5fd?style=for-the-badge&logo=github)](https://github.com/Yoshialt123/fbquake)
+
+</div>
+
+An IoT-based earthquake detection system developed as an academic thesis project.
 
 - Raspberry Pi 4 Model B.
 - MPU6050 accelerometer and gyroscope.
 - SW-420 vibration sensor.
-- Python sensor processing.
+- Python-based sensor processing.
 - Automated buzzer alerts.
+- Earthquake monitoring and detection.
 
 ---
 
-## 📈 Contribution Graph
+## 📈 Contribution Calendar
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Yoshialt123&theme=tokyo-night&hide_border=true" />
+<img src="https://ghchart.rshah.org/70A5FD/Yoshialt123" alt="Yoshi's GitHub Contribution Calendar" width="100%" />
 
 </div>
 
 ---
 
-## 🌐 Connect
+## 🌐 Connect With Me
 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Yoshialt123)
 
-**Thanks for visiting my corner of GitHub!**
+[![Repositories](https://img.shields.io/badge/Explore_My_Repositories-2962FF?style=for-the-badge&logo=github)](https://github.com/Yoshialt123?tab=repositories)
+
+</div>
+
+---
+
+<div align="center">
+
+### Thanks for visiting my corner of GitHub! ♡
 
 *"Build it. Break it. Understand it. Make it better."*
 
 </div>
+
+<!--
+Yoshialt123/Yoshialt123 is a special repository.
+Its README.md appears on your GitHub profile.
+-->
